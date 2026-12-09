@@ -9,5 +9,35 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-153618-B403-GarciaFernandezPalettaRetoreConjecture3a",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $m$ and $r$ be integers with $m\\ge 1$ and $1\\le r\\le m$. In an open chain of $N=3m$ sites, fix the numbers of $-\\kappa$ and $\\rho$ inhomogeneities at $m$ and $r$, respectively. The remaining sites carry $+\\kappa$. Prove that the minimum depth of the circuit for $t(\\kappa)$ is four, and that equation (75) attains it with the placements\n$$\n\\{3j+2:0\\le j<m\\}\\quad\\text{for }-\\kappa,\\qquad\n\\{3j+1:0\\le j<r\\}\\quad\\text{for }\\rho.\n$$",
+          "title": "García Fernández–Paletta–Retore Conjecture 3a on minimum circuit depth for a three-inhomogeneity chain of length 3m",
+          "value": "The result gives the exact layer count and an explicit placement realizing it for every allowed count of the third inhomogeneity at chain length $3m$."
+        },
+        "zh": {
+          "statement": "设 $m,r$ 为整数，且 $m\\ge 1$、$1\\le r\\le m$。考虑长度为 $N=3m$ 的开边界链，固定非均匀参数 $-\\kappa$、$\\rho$ 的个数分别为 $m$、$r$，其余站点取 $+\\kappa$。证明 $t(\\kappa)$ 电路的最小深度为四，且式 (75) 给出的配置达到该深度：\n$$\n-\\kappa\\text{ 的位置为 }\\{3j+2:0\\le j<m\\},\\qquad\n\\rho\\text{ 的位置为 }\\{3j+1:0\\le j<r\\}.\n$$",
+          "title": "García Fernández–Paletta–Retore 猜想 3a：长度为 3m 的三种非均匀参数链的最小电路深度",
+          "value": "该命题给出长度为 $3m$ 的链在第三种参数取每个允许的个数时的精确门层数，并指定一套达到该深度的位置配置。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Miguel García Fernández",
+          "Chiara Paletta",
+          "Ana L. Retore"
+        ],
+        "locator": "§3.3.1, printed and PDF p. 25, Conjecture 3a and equation (75). The order of the gates is given by Lemmas 1 and 2, equations (40) and (51).",
+        "path": "README.md",
+        "prior_credit": "García Fernández, Paletta, and Retore state the four-layer minimum on p. 23, give the attaining placement in equation (75), and express its circuit in equation (78). The lower bound follows from equations (40) and (51). The two gates on a rho bond have a neighboring gate or boundary gate between them, and a gate from the other neighboring bond or boundary outside that interval. Those four gates form a chain of successive shared-site dependencies. For (75), put the left boundary gate and the descending gates on bonds numbered 1 modulo 3 in layer 1, the right boundary gate and the descending gates on bonds numbered 0 modulo 3 in layer 2, the ascending rho gates in layer 3, and the ascending minus gates in layer 4.",
+        "revision": "781f9a42e06561457500c78f86f8dd613be09136",
+        "sha256": "25db5fddfdf5024be6105ba5f481f462afc825ee728693ddc3ac7628ba92922e"
+      },
+      "state": "preparing",
+      "target_digest": "61f77cd3bfcaa532fb627108a0f6b0769ecba8a49ceda62e22f3d930107df231"
+    }
+  }
 }

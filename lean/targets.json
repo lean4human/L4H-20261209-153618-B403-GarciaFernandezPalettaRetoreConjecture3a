@@ -24,6 +24,30 @@
           "value": "该命题给出长度为 $3m$ 的链在第三种参数取每个允许的个数时的精确门层数，并指定一套达到该深度的位置配置。"
         }
       },
+      "review": {
+        "boundary_cases": "Include m = r = 1 and r = m. For the lower bound, site 1 and site N supply boundary occurrences when a rho bond is at either end.",
+        "correspondence": {
+          "conclusion": "Equation (75) supplies an admissible four-layer witness, and no schedule over the fixed counts has fewer layers.",
+          "correspondence": "The frozen target states admissibility and scheduling at four for the prescribed placement, followed by a universal lower bound on all schedules of admissible placements.",
+          "definitions": "Finite site subsets encode labels. Lists of one-site and neighboring two-site supports encode the two passes and boundaries of the t(κ) circuit.",
+          "hypotheses": "The bounds are 1 ≤ m and 1 ≤ r ≤ m, with N = 3m, κ₋ = m and ρ₊ = r. The two position sets are disjoint and rho is excluded at site N.",
+          "reviewer": "site-review-JicgBStJBQv8Bk8O37djSsTEMHtsPcoUvfkw3tsnoB4",
+          "scope": "The count classes are only those of Conjecture 3a, for one application of t(κ) with its fundamental gates under the shared-site order.",
+          "source_statement": "Read Conjecture 3a and equation (75) on page 25 of arXiv:2607.02093v1 with the count and site conventions of equations (70) and (71)."
+        },
+        "dependencies": "Use the gate orders of equations (40) and (51), the allowed placements in (70) and (71), and the attaining positions and product in (75) and (78).",
+        "domains": "Natural numbers encode the positive integer parameters and layer counts. One-based site indices and zero-based list and layer indices are each bounded at use.",
+        "evidence": {
+          "audit_sha256": "d83eb0aa9cc584d6bcd18a5b3d73b77954e5213595216161a188d6e4ab7006d4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9b7c2f04d549962ec47c17a342e05baa735f7748bf611fd83e6fd2cd8edb0962"
+        },
+        "nonvacuity": "The modulo-three position sets give actual placements for all allowed counts. For m = r = 1 the sets are {2} and {1}.",
+        "preparer": "site-publication-781f9a42e06561457500c78f86f8dd613be09136",
+        "reviewer": "site-review-JicgBStJBQv8Bk8O37djSsTEMHtsPcoUvfkw3tsnoB4",
+        "source_sha256": "25db5fddfdf5024be6105ba5f481f462afc825ee728693ddc3ac7628ba92922e",
+        "target_digest": "61f77cd3bfcaa532fb627108a0f6b0769ecba8a49ceda62e22f3d930107df231"
+      },
       "source": {
         "authors": [
           "Miguel García Fernández",
@@ -36,7 +60,7 @@
         "revision": "781f9a42e06561457500c78f86f8dd613be09136",
         "sha256": "25db5fddfdf5024be6105ba5f481f462afc825ee728693ddc3ac7628ba92922e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "61f77cd3bfcaa532fb627108a0f6b0769ecba8a49ceda62e22f3d930107df231"
     }
   }

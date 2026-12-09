@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The inequalities are inclusive. The case m = r = 1 gives three sites, and r = m permits all m specified rho positions.",
+      "clause": "parameters",
+      "conclusion": "For each permissible pair m and r, the remaining clauses establish the same value four at that fixed length and those fixed counts.",
+      "definitions": "The source count of minus-kappa sites is κ₋ and the source count of rho sites is ρ₊. The two counts are represented by m and r for case 3a.",
+      "dependencies": "The count and length restrictions come from the first sentence of Conjecture 3a on page 25 and precede the placement in equation (75).",
+      "hypotheses": "The hypotheses are 1 ≤ m and 1 ≤ r ≤ m. Chain length 3m and minus-kappa count m are fixed before any placement is compared.",
+      "nonvacuity": "The positive parameters include m = r = 1. The prescribed sets {2} and {1} satisfy the counts in that case.",
+      "quantifiers": "The statement quantifies over each positive integer m and every integer r from 1 through m. The same bounds restrict the natural-number binders in Lean.",
+      "scope_and_credit": "The domain is the 3m case attributed to García Fernández, Paletta, and Retore. Equations (76) and (77) supply separate domains.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At m = 1 the minus set consists of site 2. At r = 1 the rho set consists of site 1, and at r = m the last rho site is N − 2.",
+      "clause": "placements",
+      "conclusion": "The first conjunct establishes admissibility of these actual sets. Injectivity gives the required cardinalities and distinct residues modulo three give disjointness.",
+      "definitions": "The Lean images of Finset.range encode the one-based positions 3j+2 and 3j+1. The two descending tuples in the paper list the same site sets.",
+      "dependencies": "Equation (75) and Figure 15 identify the site sets. Equations (70) and (71) give the allowed ranges for their positions.",
+      "hypotheses": "The bounds 1 ≤ r ≤ m ensure the largest rho position is 3r − 2 ≤ N − 2. The largest minus position is N − 1.",
+      "nonvacuity": "Every allowed pair m and r gives an explicit placement by the two finite images. Both sets contain their first indexed site.",
+      "quantifiers": "For each allowed m and r, the integer index advances by one from zero through m − 1 for minus kappa and from zero through r − 1 for rho.",
+      "scope_and_credit": "The placement is credited to the authors. The statement asks that this placement attain the minimum for each pair of counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The last site may have either sign of kappa. The first site and site N − 1 may carry rho whenever the count and disjointness conditions permit.",
+      "clause": "admissibility",
+      "conclusion": "The exhibited sets obey the same admissibility predicate as the universally quantified competing placements.",
+      "definitions": "The minus sites lie in the closed interval from 1 through N. The rho sites lie in the closed interval from 1 through N − 1. Remaining sites carry plus kappa.",
+      "dependencies": "Equation (70) permits a last minus site. Equation (71) and footnote 14 exclude a last rho site. Page 24 assigns plus kappa elsewhere.",
+      "hypotheses": "Disjointness enforces one label per site. The cardinalities enforce the fixed minus and rho counts across all competing placements.",
+      "nonvacuity": "The prescribed image sets are disjoint, have the specified cardinalities, and lie in the required intervals, so every covered count class has a placement.",
+      "quantifiers": "For each fixed N, m, and r, the comparison quantifies over every pair of finite site sets satisfying depth3aAdmissible.",
+      "scope_and_credit": "The domain consists of placements under the paper’s three-label construction. The same counts apply to the witness and the universal lower bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At site 1 a rho bond has the right boundary between its two occurrences. At site N − 1 its occurrences use site N, where the left boundary comes before or after the passes.",
+      "clause": "circuit",
+      "conclusion": "Reading the products in application order gives the descending pass on plus and rho bonds, the right boundary, then the ascending pass on minus and rho bonds. The site-N sign places the left boundary.",
+      "definitions": "An occurrence on bond j has support {j,j+1}. The right boundary has support {1} and the left boundary has support {N}.",
+      "dependencies": "Lemmas 1 and 2, equations (40) and (51), supply the two orders. The regularity steps leading to equations (43) and (45) remove scalar identities, and Figure 12 names the extra gates.",
+      "hypotheses": "Regularity removes the scalar identity factors. The rho label is excluded from site N, so one of the two boundary orders always applies.",
+      "nonvacuity": "N = 3m is at least three. Both boundary occurrences are present, and each of the r rho bonds contributes one occurrence in each pass.",
+      "quantifiers": "The support list is computed for each admissible placement. It includes every occurrence retained in either pass and both boundary occurrences.",
+      "scope_and_credit": "The support list retains the order relevant to layering of the displayed transfer-matrix circuit. The operator identities and gate names are credited to the authors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero-layer schedule cannot assign the boundary occurrences. Two gates from a rho bond have the same support and must occupy different layers.",
+      "clause": "layering",
+      "conclusion": "Occurrences on disjoint sites may share a layer. A schedule at four establishes an upper bound, and the universal inequality on every successful schedule establishes a lower bound.",
+      "definitions": "A schedule gives every in-range list index a natural layer below D. Overlapping supports force a strictly increasing layer number in the given order.",
+      "dependencies": "The paper describes depth as the number of successive gate layers on page 19. Section 3.1.2 uses commutation on disjoint sites, and page 16 allows reorderings within a layer.",
+      "hypotheses": "Only pairs of actual occurrences constrain the schedule. Nonempty support intersection expresses the shared-site condition.",
+      "nonvacuity": "For the prescribed placement the four residue-based groups supply an assignment. A finite list also always has a schedule using separate layers in list order.",
+      "quantifiers": "For a trial layer count D, the definition quantifies existentially over assignments and universally over all in-range ordered pairs of occurrences.",
+      "scope_and_credit": "The claim concerns the fundamental gate occurrences in one application of t(κ). Section 3.3.2 treats the distinct effective-depth measure using composite gates.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a rho bond at the first or last bond, the appropriate boundary gate supplies the dependency otherwise supplied by an adjacent bond. The schedule also covers N = 3.",
+      "clause": "minimum",
+      "conclusion": "The witness runs in four layers and every permissible placement that runs in D layers satisfies 4 ≤ D. These two directions give exact attainment for the specified placement.",
+      "definitions": "The fixed sets come from equation (75). The term depth3aRunsIn relates the appropriate gate support list to its possible layer counts.",
+      "dependencies": "Equations (40) and (51) give the shared-site chain lower bound. Equation (75) and the order of its gates in equation (78) give the witness schedule.",
+      "hypotheses": "The competitors may place minus kappa at site N, and they have at least one rho bond. The latter forces two occurrences on some bond.",
+      "nonvacuity": "At N = 3 with sets {2} and {1}, one can schedule the left boundary with W on bond 1, then the right boundary, then V on bond 1, and then U on bond 2.",
+      "quantifiers": "For every allowed m and r, the target requires an admissible achieving placement and quantifies over every admissible competing pair and every candidate layer count.",
+      "scope_and_credit": "The paper labels the placement Conjecture 3a and states depth four. The uniform dependency and scheduling explanation connects those claims to the frozen proposition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9b7c2f04d549962ec47c17a342e05baa735f7748bf611fd83e6fd2cd8edb0962",
+  "repository": "lean4human/L4H-20261209-153618-B403-GarciaFernandezPalettaRetoreConjecture3a",
+  "reviewer_operation": "site-review-JicgBStJBQv8Bk8O37djSsTEMHtsPcoUvfkw3tsnoB4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen statement and assumptions cover both parameters, both site sets, the complete order of fundamental gate occurrences, and the layer relation. The Lean proposition supplies admissibility and the four-layer witness for equation (75), and quantifies the four-layer lower bound over all placements at the same counts. The source attributes the placement and depth to Conjecture 3a. The correspondence uses the gate products of Lemmas 1 and 2 and the paper’s independent statements of the depth and witness.",
+  "source_digest": "25db5fddfdf5024be6105ba5f481f462afc825ee728693ddc3ac7628ba92922e",
+  "target_id": "proposition"
+}
